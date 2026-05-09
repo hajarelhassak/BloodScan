@@ -1,0 +1,6 @@
+opencv-python>=4.8
+PyQt5>=5.15
+pytesseract>=0.3.10
+matplotlib>=3.7
+symspellpy>=6.7
+rapidfuzz>=3.0

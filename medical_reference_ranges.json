@@ -1,0 +1,176 @@
+{
+    "HEMOGLOBIN": {
+        "unit": "g/dL",
+        "range": [12.0, 15.0],
+        "low_diseases": ["Anémie", "Carence en fer", "Perte de sang chronique"],
+        "high_diseases": ["Déshydratation", "Polyglobulie"]
+    },
+    "WBC": {
+        "unit": "/µL",
+        "range": [4000, 11000],
+        "low_diseases": ["Infection virale", "Insuffisance médullaire"],
+        "high_diseases": ["Infection bactérienne", "État inflammatoire"]
+    },
+    "RBC": {
+        "unit": "M/µL",
+        "range": [4.2, 5.4],
+        "low_diseases": ["Anémie"],
+        "high_diseases": ["Polyglobulie", "Déshydratation"]
+    },
+    "PLATELET": {
+        "unit": "/µL",
+        "range": [150000, 450000],
+        "low_diseases": ["Thrombopénie", "Infection virale"],
+        "high_diseases": ["Thrombocytose réactionnelle", "Inflammation"]
+    },
+    "MCV": {
+        "unit": "fL",
+        "range": [80, 100],
+        "low_diseases": ["Anémie microcytaire", "Carence en fer"],
+        "high_diseases": ["Anémie macrocytaire", "Carence en vitamine B12"]
+    },
+    "MCH": {
+        "unit": "pg",
+        "range": [27, 33],
+        "low_diseases": ["Anémie hypochrome"],
+        "high_diseases": ["Macrocytose"]
+    },
+    "MCHC": {
+        "unit": "g/dL",
+        "range": [32, 36],
+        "low_diseases": ["Anémie par carence en fer"],
+        "high_diseases": ["Sphérocytose"]
+    },
+    "HEMATOCRIT": {
+        "unit": "%",
+        "range": [36, 46],
+        "low_diseases": ["Anémie", "Hémorragie"],
+        "high_diseases": ["Déshydratation", "Polyglobulie"]
+    },
+    "PCV": {
+        "unit": "%",
+        "range": [36, 46],
+        "low_diseases": ["Anémie", "Hémorragie"],
+        "high_diseases": ["Déshydratation", "Polyglobulie"]
+    },
+    "RDW": {
+        "unit": "%",
+        "range": [11.5, 14.5],
+        "low_diseases": ["Variabilité des globules rarement clinique seule"],
+        "high_diseases": ["Anisocytose", "Mélange de populations érythrocytaires"]
+    },
+    "NEUTROPHIL": {
+        "unit": "%",
+        "range": [40, 70],
+        "low_diseases": ["Neutropénie", "Infection virale"],
+        "high_diseases": ["Infection aiguë", "Inflammation"]
+    },
+    "ABSOLUTE NEUTROPHIL COUNT": {
+        "unit": "/µL",
+        "range": [1800, 7800],
+        "low_diseases": ["Neutropénie", "Insuffisance médullaire"],
+        "high_diseases": ["Infection bactérienne aiguë", "Réponse inflammatoire"]
+    },
+    "LYMPHOCYTE": {
+        "unit": "%",
+        "range": [20, 40],
+        "low_diseases": ["Réponse au stress", "Immunosuppression"],
+        "high_diseases": ["Infection virale", "Infection chronique"]
+    },
+    "MONOCYTE": {
+        "unit": "%",
+        "range": [2, 10],
+        "low_diseases": ["Souvent sans signification isolée"],
+        "high_diseases": ["Inflammation chronique", "Reprise médullaire"]
+    },
+    "EOSINOPHIL": {
+        "unit": "%",
+        "range": [1, 6],
+        "low_diseases": ["Souvent sans signification clinique"],
+        "high_diseases": ["Allergie", "Parasitose"]
+    },
+    "ABSOLUTE EOSINOPHIL COUNT": {
+        "unit": "/µL",
+        "range": [0, 500],
+        "low_diseases": ["Souvent sans signification clinique"],
+        "high_diseases": ["Allergie", "Parasitose", "Autres causes inflammatoires"]
+    },
+    "BASOPHIL": {
+        "unit": "%",
+        "range": [0, 2],
+        "low_diseases": ["Souvent sans signification clinique"],
+        "high_diseases": ["Allergie", "Trouble myéloprolifératif"]
+    },
+    "GLUCOSE": {
+        "unit": "mg/dL",
+        "range": [70, 99],
+        "low_diseases": ["Hypoglycémie"],
+        "high_diseases": ["Hyperglycémie", "Diabète (à confirmer cliniquement)"]
+    },
+    "UREA": {
+        "unit": "mg/dL",
+        "range": [15, 40],
+        "low_diseases": ["Atteinte hépatique", "Apport protéique faible"],
+        "high_diseases": ["Insuffisance rénale", "Déshydratation"]
+    },
+    "CREATININE": {
+        "unit": "mg/dL",
+        "range": [0.6, 1.3],
+        "low_diseases": ["Masse musculaire faible"],
+        "high_diseases": ["Maladie rénale", "Insuffisance rénale"]
+    },
+    "POTASSIUM": {
+        "unit": "mEq/L",
+        "range": [3.5, 5.1],
+        "low_diseases": ["Hypokaliémie"],
+        "high_diseases": ["Hyperkaliémie"]
+    },
+    "CHLORIDE": {
+        "unit": "mEq/L",
+        "range": [98, 107],
+        "low_diseases": ["Troubles acido-basiques possibles"],
+        "high_diseases": ["Troubles acido-basiques possibles"]
+    },
+    "PHOSPHORUS": {
+        "unit": "mg/dL",
+        "range": [2.5, 4.5],
+        "low_diseases": ["Hypophosphatémie"],
+        "high_diseases": ["Hyperphosphatémie", "Insuffisance rénale possible"]
+    },
+    "ALBUMIN": {
+        "unit": "g/dL",
+        "range": [3.5, 5.2],
+        "low_diseases": ["Malnutrition", "Syndrome néphrotique", "Atteinte hépatique"],
+        "high_diseases": ["Déshydratation possible"]
+    },
+    "CHOLESTEROL": {
+        "unit": "mg/dL",
+        "range": [0, 200],
+        "low_diseases": ["Taux bas rarement pathologique seul"],
+        "high_diseases": ["Hypercholestérolémie", "Risque cardiovasculaire (contexte global)"]
+    },
+    "HDL": {
+        "unit": "mg/dL",
+        "range": [40, 100],
+        "low_diseases": ["HDL bas : risque cardiovasculaire à intégrer au profil lipidique"],
+        "high_diseases": ["HDL élevé : souvent favorable ; interprétation globale du bilan lipidique"]
+    },
+    "PROTEIN": {
+        "unit": "mg/L",
+        "range": [0, 6],
+        "low_diseases": ["Protéinurie négligeable"],
+        "high_diseases": ["Protéinurie élevée", "Atteinte rénale ou inflammatoire (à corréler)"]
+    },
+    "PH": {
+        "unit": "",
+        "range": [4.6, 8.0],
+        "low_diseases": ["Urines très acides"],
+        "high_diseases": ["Urines alcalines", "Infection urinaire possible (contexte)"]
+    },
+    "BLOOD": {
+        "unit": "%",
+        "range": [0, 8],
+        "low_diseases": ["Souvent sans signification isolée"],
+        "high_diseases": ["Hématurie possible", "Inflammation des voies urinaires"]
+    }
+}
